@@ -1,7 +1,6 @@
 # 📦 Gestion de Catalogue de Produits | Angular 19
 
 ### **Activité Pratique N°3 - Module JEE & Middleware**
-> *Intégration Full-stack basée sur les modèles réactifs modernes.*
 
 ---
 
